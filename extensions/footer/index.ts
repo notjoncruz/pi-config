@@ -32,7 +32,7 @@ export default function (pi: ExtensionAPI) {
   pi.on("session_start", (_event, ctx) => {
     if (ctx.mode !== "tui") return;
 
-    ctx.ui.setTitle(`pi · ${basename(ctx.cwd) || ctx.cwd}`);
+    ctx.ui.setTitle(`Pi · ${basename(ctx.cwd) || ctx.cwd}`);
     ctx.ui.setFooter((tui, theme, footerData) => {
       const unsubscribe = footerData.onBranchChange(() => tui.requestRender());
 
